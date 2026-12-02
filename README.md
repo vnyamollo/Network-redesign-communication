@@ -1,4 +1,4 @@
-# Transit-Network-redesign-communication - User- study
+# Transit-Network-redesign-communication - User study
 
 An interactive map of bus routes in the Worcester Regional Transit Authority (WRTA) study area, with a switch to view either the current network or a proposed network.
 
